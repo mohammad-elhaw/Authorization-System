@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/Modules/" />
+  <Folder Name="/Modules/Applications/">
+    <Project Path="Modules/Applications/Applications.Api/Applications.Api.csproj" Id="865305b0-e03f-489c-829b-9dd64d726ecf" />
+  </Folder>
+  <Folder Name="/Modules/Identity/">
+    <Project Path="Modules/Identity/Identity.Api/Identity.Api.csproj" Id="9c0b130e-7640-4b55-9778-acfd9cadb6b0" />
+    <Project Path="Modules/Identity/Identity.Application/Identity.Application.csproj" Id="f72d26e0-be83-4576-8af7-27daf20201cc" />
+    <Project Path="Modules/Identity/Identity.Domain/Identity.Domain.csproj" Id="87295788-5d0d-4fef-8518-959ed2274676" />
+    <Project Path="Modules/Identity/Identity.Infrastructure/Identity.Infrastructure.csproj" Id="9d00cd39-afc5-444c-9e8f-ddf4a750304e" />
+  </Folder>
+  <Project Path="AuthorizationSystem.Gateway/AuthorizationSystem.Gateway.csproj" />
+</Solution>
